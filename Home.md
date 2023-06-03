@@ -9,6 +9,7 @@ Adding parent links / pointers to each and every node in **pycparser** is a lot 
 Besides, parent links can be easily emulated. One simple way is to override the ``generic_visit`` method of ``NodeVisitor`` to keep a ``parent`` attribute when visiting a node's children:
 
 .. sourcecode:: python
+
   def generic_visit(self, node):
      """ Called if no explicit visitor function exists for a 
           node. Implements preorder visiting of the node.
