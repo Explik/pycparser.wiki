@@ -22,6 +22,7 @@ Besides, parent links can be easily emulated. One simple way is to override the 
       self.visit(c)
    self.current_parent = oldparent
 
-Now visitor methods can access ``node.data['parent']`` to get to the visited node's parent. It just costs us 3 lines of code - not much effort!
+This operation can be done in a previous visitor, allowing your visitor to access ``node.data['parent']`` to get to the visited node's parent.
+As if parent links were there in the first place - without to much effort! 
 
 Python is a highly dynamic language, and much more interesting additions can be made with very small code changes - one example would be keeping a full stack of parents when traversing down into children. Don't forget that the whole ``NodeVisitor`` class is just 5 lines of code in 2 methods.
